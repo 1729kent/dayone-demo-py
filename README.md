@@ -10,7 +10,13 @@
    uv sync
    ```
 
-2. アプリを起動:
+2. データベースを初期化:
+
+   ```
+   uv run python db_init.py
+   ```
+
+3. アプリを起動:
 
    ```
    uv run python main.py
